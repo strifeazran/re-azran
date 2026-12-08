@@ -70,7 +70,7 @@ h1{font-size:clamp(32px,8vw,46px);line-height:1.08;margin:0;font-weight:900;text
 </div></header>
 
 <style>
-.band{padding:8px max(6vw,22px) 8px;background-color:#3a67bb;background-image:linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;}
+.band{padding:8px max(6vw,22px) 0;background-color:#3a67bb;background-image:linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;}
 .card{background:var(--card);border:1px solid rgba(255,255,255,.6);outline:1px solid rgba(255,255,255,.35);outline-offset:4px;border-radius:4px;box-shadow:0 10px 24px rgba(8,25,70,.25);padding:26px 22px;margin-bottom:22px}
 h2{font-size:22px;margin:0 0 14px;font-weight:900;color:var(--bp2)}
 :root[data-theme=dark] h2{color:#fff}
@@ -78,6 +78,7 @@ h2{font-size:22px;margin:0 0 14px;font-weight:900;color:var(--bp2)}
 ul{list-style:none;padding:0;margin:0}
 li{padding:12px 0 12px 26px;border-top:1px dashed var(--line);position:relative}
 li:first-child{border-top:0}
+li:last-child{padding-bottom:0}
 li::before{content:"";position:absolute;left:4px;top:21px;width:10px;height:10px;border:2px solid var(--bp2);transform:rotate(45deg)}
 li b{display:block;font-weight:700;line-height:1.45}
 li .d{display:block;font-size:15px;color:var(--mute);line-height:1.55;margin-top:2px}
@@ -353,7 +354,7 @@ li .d{display:block;font-size:15px;color:var(--mute);line-height:1.55;margin-top
 .ct h2{color:#fff!important}
 .ct .btns{margin-top:0;padding-top:12px}
 .btns{display:grid;gap:14px;margin-top:12px}
-.ct .card{padding:26px 22px 38px;background:#2b5aac;color:#fff}
+.ct .card{padding:26px 22px;background:#2b5aac;color:#fff}
 .btns{gap:14px}
 .btn{display:flex;justify-content:space-between;align-items:center;min-height:54px;padding:0 20px 0 46px;border-radius:999px;white-space:nowrap;gap:10px;text-decoration:none;font-weight:700;font-size:17px;color:#fff;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.07);box-shadow:3px 3px 0 rgba(8,25,70,.45);position:relative;transition:background .15s,transform .1s}
 .btn:hover{background:rgba(255,255,255,.16)}
