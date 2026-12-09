@@ -359,10 +359,10 @@ li .d{display:block;font-size:15px;color:var(--mute);line-height:1.55;margin-top
 <section class="card tl">
 <h2>經歷</h2>
 <ul>
-<li><span class="yr">2025.3 – 至今</span><b>全國不動產 板橋加盟店</b><span class="d">不動產營業員</span></li>
-<li><span class="yr">2015.9 – 2020.6</span><b>科技業資深經理</b><span class="d">專案管理</span></li>
+<li><span class="yr" data-from="2025.3">2025.3 – 至今 · 1 年 10 個月</span><b>全國不動產 板橋加盟店</b><span class="d">不動產營業員</span></li>
+<li><span class="yr">2015.9 – 2020.6 · 4 年 10 個月</span><b>科技業資深經理</b><span class="d">專案管理</span></li>
 <li><span class="yr">2014.3</span><b>取得不動產經紀人證書</b></li>
-<li><span class="yr">2007.1 – 2008.3</span><b>太平洋房屋 光復直營店</b><span class="d">不動產營業員</span></li>
+<li><span class="yr">2007.1 – 2008.3 · 1 年 3 個月</span><b>太平洋房屋 光復直營店</b><span class="d">不動產營業員</span></li>
 <li><span class="yr">學歷</span><b>建築系畢業</b></li>
 </ul>
 </section>
@@ -401,5 +401,6 @@ li .d{display:block;font-size:15px;color:var(--mute);line-height:1.55;margin-top
 (function(){function f(){var t=document.querySelectorAll('a.hook.go .tx'),m=0;t.forEach(function(e){e.style.width='';m=Math.max(m,e.scrollWidth)});t.forEach(function(e){e.style.width=m+'px'})}
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);window.addEventListener('load',f);window.addEventListener('resize',f);f()})();
 </script>
+<script>(function(){var n=new Date();document.querySelectorAll('[data-from]').forEach(function(e){var a=e.dataset.from.split('.'),m=(n.getFullYear()-a[0])*12+(n.getMonth()+1-a[1])+1,y=Math.floor(m/12),r=m%12;e.textContent=e.dataset.from+' – 至今 · '+(y?y+' 年':'')+(y&&r?' ':'')+(r?r+' 個月':'');});})();</script>
 </body>
 </html>
