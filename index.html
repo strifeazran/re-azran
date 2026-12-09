@@ -22,8 +22,8 @@
    PICTURE 白線格局圖＋尺寸標註＋紅筆圈出的成交數
    COLOUR 藍晒藍、紙白、紅鉛筆；夜間為深藍
    TYPE Noto Sans TC 900 標題、400 內文 / LAYOUT 單欄卡片，手機優先 */
-:root{color-scheme:light dark;--bp:light-dark(#3a67bb,#1e3f80);--bp2:light-dark(#2a60bd,#1b3d85);--paper:light-dark(#f6f8fb,#0d1730);--card:light-dark(#fff,#2b5aac);--ink:light-dark(#14213d,#e8eefb);--mute:light-dark(#53627f,#c4d4f2);--red:#e0402e;--line:light-dark(#d9e1ee,rgba(255,255,255,.28))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bp:light-dark(#3a67bb,#1e3f80);--bp2:light-dark(#2a60bd,#1b3d85);--paper:light-dark(#f6f8fb,#0d1730);--card:light-dark(#fff,#2b5aac);--ink:light-dark(#14213d,#e8eefb);--mute:light-dark(#53627f,#c4d4f2);--red:#e0402e;--line:light-dark(#d9e1ee,rgba(255,255,255,.28))}
+:root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
@@ -90,7 +90,7 @@ h1{font-size:clamp(32px,8vw,46px);line-height:1.08;margin:0;font-weight:900;text
 .band{padding:8px max(6vw,22px) 22px;background-color:#3a67bb;background-image:linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;}
 .card{background:var(--card);border:1px solid rgba(255,255,255,.6);outline:1px solid rgba(255,255,255,.35);outline-offset:4px;border-radius:4px;box-shadow:0 10px 24px rgba(8,25,70,.25);padding:26px 22px;margin-bottom:22px}
 h2{font-size:22px;margin:0 0 14px;font-weight:900;color:var(--bp2)}
-:root[data-theme=dark] h2{color:#fff}
+h2{color:#fff}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) h2{color:#fff}}
 ul{list-style:none;padding:0;margin:0}
 li{padding:12px 0 12px 26px;border-top:1px dashed var(--line);position:relative}
