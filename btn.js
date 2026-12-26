@@ -4,3 +4,5 @@ g.dataset.b.split(',').forEach((t,i)=>{const[b,f]=C[i%6],x=document.createElemen
 x.style.cssText=`background:#${b}!important;color:#${f}!important;border-radius:8px;padding:8px 14px;font-size:14px;cursor:pointer`;
 x.onclick=()=>{if(g.dataset.k)return;g.dataset.k=1;g.style.opacity=.5;sendPrompt(t.split(' ')[1])};
 x.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();x.onclick()}};g.append(x)})})();
+['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup','mouseover','mousemove'].forEach(n=>addEventListener(n,e=>e.stopImmediatePropagation(),{capture:true,passive:true}));
+addEventListener('click',e=>{if(!e.target.closest('[role=button],a,button,input'))e.stopImmediatePropagation()},true);
